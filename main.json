@@ -1,0 +1,14 @@
+{
+  "versions": [
+    {
+      "id": "0.50",
+      "name": "000.50 PRIVATE ALPHA",
+      "status": "private_alpha"
+    },
+    {
+      "id": "0.100",
+      "name": "00.100 PUBLIC BETA",
+      "status": "public_beta"
+    }
+  ]
+}
